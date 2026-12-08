@@ -1,0 +1,8 @@
+site_name: Seedance 3.0 Documentation
+site_url: https://seedance-3-ai.readthedocs.io/
+site_description: Documentation, prompt engineering workflows, and multi-shot video production guides for Seedance 3.0 AI Video Generator.
+repo_url: https://github.com/Jennifer249/seedance-3-ai
+nav:
+  - Home: index.md
+  - Prompt Engineering Guide: prompt-guide.md
+  - Multi-Shot Workflows: workflows.md
